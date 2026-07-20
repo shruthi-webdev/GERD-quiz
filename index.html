@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,13 +8,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <header class="header">
         <div class="header-content">
             <div class="logo-container">
                 <div class="logo-icon">
-                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                        </path>
+                    </svg>
                 </div>
                 <div>
                     <h1 class="header-title">GERD Research Study</h1>
@@ -28,12 +34,12 @@
     </header>
 
     <main class="main-container">
-        
+
         <aside class="sidebar">
             <div class="card sidebar-inner">
                 <h2 class="sidebar-title">Questionnaire Progress</h2>
                 <nav class="nav-list" id="progress-nav">
-                    
+
                     <div class="nav-item active" id="nav-step-1">
                         <div class="nav-circle">1</div>
                         <div class="nav-text">
@@ -41,9 +47,9 @@
                             <p>Participation info</p>
                         </div>
                     </div>
-                    
+
                     <div class="nav-line"></div>
-                    
+
                     <div class="nav-item" id="nav-step-2">
                         <div class="nav-circle">2</div>
                         <div class="nav-text">
@@ -167,25 +173,30 @@
 
         <div class="content-area">
             <form id="gerd-form" class="card" onsubmit="return false;">
-                
+
                 <!-- SECTION 1: CONSENT -->
                 <div id="section-1" class="form-section active">
                     <div class="section-header">
                         <span class="section-badge">Section 1</span>
                         <h2 class="section-title">Participation Information and Consent</h2>
                     </div>
-                    
+
                     <div class="info-box">
                         <h3>Study Title:</h3>
-                        <p>Development and Validation of a Mobile Application for Self-Detection of Gastroesophageal Reflux Disease (GERD) in Urban Areas of Mysuru.</p>
+                        <p>Development and Validation of a Mobile Application for Self-Detection of Gastroesophageal
+                            Reflux Disease (GERD) in Urban Areas of Mysuru.</p>
                         <br>
                         <h3>Participant Information:</h3>
-                        <p>You are invited to participate in a study aimed at developing and validating a mobile application for the self-detection of GERD symptoms. Your participation is voluntary and all responses will be kept confidential. The application is intended only as a screening tool and not for medical diagnosis.</p>
+                        <p>You are invited to participate in a study aimed at developing and validating a mobile
+                            application for the self-detection of GERD symptoms. Your participation is voluntary and all
+                            responses will be kept confidential. The application is intended only as a screening tool
+                            and not for medical diagnosis.</p>
                     </div>
-                    
+
                     <div class="consent-statement">
                         <h3>Consent Statement:</h3>
-                        <p>I have read and understood the information provided above and voluntarily agree to participate in this study.</p>
+                        <p>I have read and understood the information provided above and voluntarily agree to
+                            participate in this study.</p>
                     </div>
 
                     <div>
@@ -200,12 +211,17 @@
                     </div>
 
                     <div id="consent-error" class="alert-error">
-                        <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z" clip-rule="evenodd"></path></svg>
+                        <svg fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd"
+                                d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z"
+                                clip-rule="evenodd"></path>
+                        </svg>
                         <span id="consent-error-text">You must agree to participate to continue.</span>
                     </div>
 
                     <div class="form-footer">
-                        <button type="button" onclick="nextStep(2)" class="btn btn-primary btn-align-right">Proceed to Section 2</button>
+                        <button type="button" onclick="nextStep(2)" class="btn btn-primary btn-align-right">Proceed to
+                            Section 2</button>
                     </div>
                 </div>
 
@@ -217,20 +233,24 @@
                     </div>
 
                     <div class="form-grid">
-                        
+
                         <!-- 1. Age -->
                         <div class="form-group">
                             <label class="field-label">1. Age (years)</label>
-                            <input type="number" name="age" min="1" max="120" placeholder="Enter age" class="input-text">
+                            <input type="number" name="age" min="1" max="120" placeholder="Enter age"
+                                class="input-text">
                         </div>
 
                         <!-- 2. Gender -->
                         <div class="form-group">
                             <label class="field-label">2. Gender</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="gender" value="Male" class="custom-radio"><span>Male</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gender" value="Female" class="custom-radio"><span>Female</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gender" value="Other" class="custom-radio"><span>Other</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gender" value="Male"
+                                        class="custom-radio"><span>Male</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gender" value="Female"
+                                        class="custom-radio"><span>Female</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gender" value="Other"
+                                        class="custom-radio"><span>Other</span></label>
                             </div>
                         </div>
 
@@ -238,12 +258,20 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">3. Education (Participant)</label>
                             <div class="radio-grid">
-                                <label class="inline-radio-option"><input type="radio" name="education" value="No formal" class="custom-radio"><span>No formal education</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="education" value="Primary" class="custom-radio"><span>Primary school</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="education" value="Secondary" class="custom-radio"><span>Secondary school</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="education" value="Higher secondary" class="custom-radio"><span>Higher secondary</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="education" value="Graduate" class="custom-radio"><span>Graduate</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="education" value="Postgraduate" class="custom-radio"><span>Postgraduate and above</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education"
+                                        value="No formal" class="custom-radio"><span>No formal education</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education" value="Primary"
+                                        class="custom-radio"><span>Primary school</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education"
+                                        value="Secondary" class="custom-radio"><span>Secondary school</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education"
+                                        value="Higher secondary" class="custom-radio"><span>Higher
+                                        secondary</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education" value="Graduate"
+                                        class="custom-radio"><span>Graduate</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="education"
+                                        value="Postgraduate" class="custom-radio"><span>Postgraduate and
+                                        above</span></label>
                             </div>
                         </div>
 
@@ -251,56 +279,106 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">4. Occupation (Participant)</label>
                             <div class="radio-grid" style="margin-bottom: 1rem;">
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Student" class="custom-radio"><span>Student</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Homemaker" class="custom-radio"><span>Homemaker</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Employed" class="custom-radio"><span>Employed</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Self-employed" class="custom-radio"><span>Self-employed</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Unemployed" class="custom-radio"><span>Unemployed</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Others" class="custom-radio" onchange="document.getElementById('occ-other').focus()"><span>Others</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Student"
+                                        class="custom-radio"><span>Student</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation"
+                                        value="Homemaker" class="custom-radio"><span>Homemaker</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation"
+                                        value="Employed" class="custom-radio"><span>Employed</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation"
+                                        value="Self-employed" class="custom-radio"><span>Self-employed</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation"
+                                        value="Unemployed" class="custom-radio"><span>Unemployed</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupation" value="Others"
+                                        class="custom-radio"
+                                        onchange="document.getElementById('occ-other').focus()"><span>Others</span></label>
                             </div>
-                            <input type="text" id="occ-other" name="occupation_other" placeholder="If others, please specify..." class="input-text" style="max-width: 300px;">
+                            <input type="text" id="occ-other" name="occupation_other"
+                                placeholder="If others, please specify..." class="input-text" style="max-width: 300px;">
                         </div>
-                        
+
                         <!-- 5. Status Header -->
                         <div class="col-span-2 divider">
                             <h3 class="divider-title"> Socioeconomic Status</h3>
-                            
+
                         </div>
 
                         <!-- 6. Education of Head -->
                         <div class="form-group col-span-2">
                             <label class="field-label">6. Education of Head of the Family</label>
-                            <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Illiterate" class="custom-radio"><span>Illiterate</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Primary" class="custom-radio"><span>Primary school</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Middle" class="custom-radio"><span>Middle school</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="High" class="custom-radio"><span>High school</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Diploma" class="custom-radio"><span>Intermediate / Diploma</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Graduate" class="custom-radio"><span>Graduate</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_edu" value="Professional" class="custom-radio"><span>Professional / Honors</span></label>
-                            </div>
+                            <select name="head_edu" class="form-input"
+                                style="width: 100%; max-width: 400px; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 1rem; color: var(--text-color); background-color: white;">
+                                <option value="" data-score="0" disabled selected>Select Education Level</option>
+                                <option value="Profession or honors" data-score="7">Profession or honors</option>
+                                <option value="Graduate" data-score="6">Graduate</option>
+                                <option value="Intermediate or diploma" data-score="5">Intermediate or diploma</option>
+                                <option value="High school certificate" data-score="4">High school certificate</option>
+                                <option value="Middle school certificate" data-score="3">Middle school certificate
+                                </option>
+                                <option value="Primary school certificate" data-score="2">Primary school certificate
+                                </option>
+                                <option value="Illiterate" data-score="1">Illiterate</option>
+                            </select>
                         </div>
 
                         <!-- 7. Occupation of Head -->
                         <div class="form-group col-span-2">
                             <label class="field-label">7. Occupation of Head of the Family</label>
-                            <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Unemployed" class="custom-radio"><span>Unemployed</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Unskilled" class="custom-radio"><span>Unskilled worker</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Semi-skilled" class="custom-radio"><span>Semi-skilled worker</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Skilled" class="custom-radio"><span>Skilled worker</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Clerical" class="custom-radio"><span>Clerical/Shop/Farmer</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Semi-professional" class="custom-radio"><span>Semi-professional</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="head_occ" value="Professional" class="custom-radio"><span>Professional</span></label>
-                            </div>
+                            <select name="head_occ" class="form-input"
+                                style="width: 100%; max-width: 400px; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 1rem; color: var(--text-color); background-color: white;">
+                                <option value="" data-score="0" disabled selected>Select Occupation</option>
+                                <option value="Legislators, senior officials and managers" data-score="10">Legislators,
+                                    senior officials and managers</option>
+                                <option value="Professionals" data-score="9">Professionals</option>
+                                <option value="Technicians and associate professionals" data-score="8">Technicians and
+                                    associate professionals</option>
+                                <option value="Clerks" data-score="7">Clerks</option>
+                                <option value="Skilled workers and shop and market sales workers" data-score="6">Skilled
+                                    workers and shop and market sales workers</option>
+                                <option value="Skilled agricultural and fishery workers" data-score="5">Skilled
+                                    agricultural and fishery workers</option>
+                                <option value="Craft and related trade workers" data-score="4">Craft and related trade
+                                    workers</option>
+                                <option value="Plant and machine operators and assemblers" data-score="3">Plant and
+                                    machine operators and assemblers</option>
+                                <option value="Elementary occupation" data-score="2">Elementary occupation</option>
+                                <option value="Unemployed" data-score="1">Unemployed</option>
+                            </select>
                         </div>
 
                         <!-- 8. Income -->
-                        <div class="form-group">
-                            <label class="field-label">8. Monthly Family Income (₹)</label>
-                            <div class="input-wrapper">
-                                <span class="currency-symbol">₹</span>
-                                <input type="number" name="income" min="0" placeholder="0" class="input-text input-with-symbol">
+                        <div class="form-group col-span-2">
+                            <label class="field-label">8. Monthly Family Income (₹) (2026 update)</label>
+                            <select name="income" class="form-input"
+                                style="width: 100%; max-width: 400px; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 1rem; color: var(--text-color); background-color: white;">
+                                <option value="" data-score="0" disabled selected>Select Monthly Income</option>
+                                <option value="≥165420" data-score="12">₹1,65,420 and above</option>
+                                <option value="82710-165419" data-score="10">₹82,710 - ₹1,65,419</option>
+                                <option value="62030-82709" data-score="6">₹62,030 - ₹82,709</option>
+                                <option value="41355-62029" data-score="4">₹41,355 - ₹62,029</option>
+                                <option value="24813-41354" data-score="3">₹24,813 - ₹41,354</option>
+                                <option value="8271-24812" data-score="2">₹8,271 - ₹24,812</option>
+                                <option value="≤8270" data-score="1">≤₹8,270</option>
+                            </select>
+                        </div>
+
+                        <!-- Calculated Socioeconomic Status -->
+                        <div class="form-group col-span-2 anthro-box" style="margin-top: 0.5rem; margin-bottom: 1rem;">
+                            <div class="anthro-header">
+                                <h3 class="divider-title">Calculated Socioeconomic Status
+                                </h3>
+                            </div>
+                            <div class="anthro-grid" style="grid-template-columns: 1fr;">
+                                <div>
+                                    <div class="bmi-container">
+                                        <input type="text" id="ses-score-display" readonly placeholder="Score: --"
+                                            class="bmi-input"
+                                            style="width: 140px; font-weight: bold; background-color: var(--border-color);">
+                                        <div id="ses-class-display" class="bmi-badge" style="display: none;"></div>
+                                    </div>
+                                    <p class="help-text">* Calculates automatically based on Education, Occupation, and
+                                        Income.</p>
+                                </div>
                             </div>
                         </div>
 
@@ -308,9 +386,12 @@
                         <div class="form-group">
                             <label class="field-label">9. Type of Family</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="family_type" value="Nuclear" class="custom-radio"><span>Nuclear</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_type" value="Joint" class="custom-radio"><span>Joint</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_type" value="Three-gen" class="custom-radio"><span>Three-generation</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_type"
+                                        value="Nuclear" class="custom-radio"><span>Nuclear</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_type" value="Joint"
+                                        class="custom-radio"><span>Joint</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_type"
+                                        value="Three-gen" class="custom-radio"><span>Three-generation</span></label>
                             </div>
                         </div>
 
@@ -318,9 +399,12 @@
                         <div class="form-group">
                             <label class="field-label">10. Number of Family Members</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="family_members" value="1-3" class="custom-radio"><span>1–3</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_members" value="4-6" class="custom-radio"><span>4–6</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_members" value=">6" class="custom-radio"><span>>6</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_members" value="1-3"
+                                        class="custom-radio"><span>1–3</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_members" value="4-6"
+                                        class="custom-radio"><span>4–6</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_members" value=">6"
+                                        class="custom-radio"><span>>6</span></label>
                             </div>
                         </div>
 
@@ -328,10 +412,14 @@
                         <div class="form-group">
                             <label class="field-label">11. Marital Status</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="marital" value="Unmarried" class="custom-radio"><span>Unmarried</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="marital" value="Married" class="custom-radio"><span>Married</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="marital" value="Widowed" class="custom-radio"><span>Widowed</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="marital" value="Divorced" class="custom-radio"><span>Divorced</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="marital" value="Unmarried"
+                                        class="custom-radio"><span>Unmarried</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="marital" value="Married"
+                                        class="custom-radio"><span>Married</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="marital" value="Widowed"
+                                        class="custom-radio"><span>Widowed</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="marital" value="Divorced"
+                                        class="custom-radio"><span>Divorced</span></label>
                             </div>
                         </div>
 
@@ -339,24 +427,32 @@
                         <div class="form-group col-span-2 anthro-box">
                             <div class="anthro-header">
                                 <div class="anthro-icon">
-                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                        xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
+                                        </path>
+                                    </svg>
                                 </div>
                                 <h3 class="divider-title">12. Anthropometric Measurements</h3>
                             </div>
-                            
+
                             <div class="anthro-grid">
                                 <div>
                                     <label class="field-label">Height (cm)</label>
-                                    <input type="number" id="height" name="height" placeholder="e.g., 170" class="input-text">
+                                    <input type="number" id="height" name="height" placeholder="e.g., 170"
+                                        class="input-text">
                                 </div>
                                 <div>
                                     <label class="field-label">Weight (kg)</label>
-                                    <input type="number" id="weight" name="weight" placeholder="e.g., 65" class="input-text">
+                                    <input type="number" id="weight" name="weight" placeholder="e.g., 65"
+                                        class="input-text">
                                 </div>
                                 <div>
                                     <label class="field-label">Calculated BMI</label>
                                     <div class="bmi-container">
-                                        <input type="text" id="bmi-result" readonly placeholder="Auto-calculated" class="bmi-input">
+                                        <input type="text" id="bmi-result" readonly placeholder="Auto-calculated"
+                                            class="bmi-input">
                                         <div id="bmi-category" class="bmi-badge"></div>
                                     </div>
                                     <p class="help-text">* Calculates automatically.</p>
@@ -385,36 +481,56 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">13. Do you perform regular physical exercise?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="exercise" value="Yes" class="custom-radio" onchange="toggleExerciseDetails(true)"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="exercise" value="No" class="custom-radio" onchange="toggleExerciseDetails(false)"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="exercise" value="Yes"
+                                        class="custom-radio"
+                                        onchange="toggleExerciseDetails(true)"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="exercise" value="No"
+                                        class="custom-radio"
+                                        onchange="toggleExerciseDetails(false)"><span>No</span></label>
                             </div>
                         </div>
 
                         <!-- 14. Exercise Details (Conditional Block) -->
                         <div id="exercise-details" class="col-span-2 conditional-content">
                             <h3 class="divider-title" style="margin-bottom: 1.5rem;">14. Exercise Details</h3>
-                            
+
                             <!-- Type -->
                             <div class="form-group" style="margin-bottom: 2rem;">
                                 <label class="field-label">Type of exercise (Select all that apply):</label>
                                 <div class="radio-grid radio-grid-4">
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Walking" class="custom-checkbox"><span>Walking</span></label>
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Running" class="custom-checkbox"><span>Running / Jogging</span></label>
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Gym" class="custom-checkbox"><span>Gym / Strength training</span></label>
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Yoga" class="custom-checkbox"><span>Yoga</span></label>
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Sports" class="custom-checkbox"><span>Sports</span></label>
-                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type" value="Others" class="custom-checkbox" onchange="document.getElementById('exercise-other').focus()"><span>Others</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Walking" class="custom-checkbox"><span>Walking</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Running" class="custom-checkbox"><span>Running /
+                                            Jogging</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Gym" class="custom-checkbox"><span>Gym / Strength
+                                            training</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Yoga" class="custom-checkbox"><span>Yoga</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Sports" class="custom-checkbox"><span>Sports</span></label>
+                                    <label class="inline-radio-option"><input type="checkbox" name="exercise_type"
+                                            value="Others" class="custom-checkbox"
+                                            onchange="document.getElementById('exercise-other').focus()"><span>Others</span></label>
                                 </div>
-                                <input type="text" id="exercise-other" name="exercise_type_other" placeholder="If others, please specify..." class="input-text" style="max-width: 300px; margin-top: 1rem;">
+                                <input type="text" id="exercise-other" name="exercise_type_other"
+                                    placeholder="If others, please specify..." class="input-text"
+                                    style="max-width: 300px; margin-top: 1rem;">
                             </div>
 
                             <!-- Frequency -->
                             <div class="form-group" style="margin-bottom: 2rem;">
                                 <label class="field-label">Frequency:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq" value="Daily" class="custom-radio"><span>Daily</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq" value="3-5 days/week" class="custom-radio"><span>3–5 days/week</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq" value="1-2 days/week" class="custom-radio"><span>1–2 days/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq"
+                                            value="Daily" class="custom-radio"><span>Daily</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq"
+                                            value="3-5 days/week" class="custom-radio"><span>3–5
+                                            days/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_freq"
+                                            value="1-2 days/week" class="custom-radio"><span>1–2
+                                            days/week</span></label>
                                 </div>
                             </div>
 
@@ -422,9 +538,14 @@
                             <div class="form-group">
                                 <label class="field-label">Duration per session:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration" value="<30 minutes" class="custom-radio"><span><30 minutes</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration" value="30-60 minutes" class="custom-radio"><span>30–60 minutes</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration" value=">60 minutes" class="custom-radio"><span>>60 minutes</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration"
+                                            value="<30 minutes" class="custom-radio"><span>
+                                            <30 minutes</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration"
+                                            value="30-60 minutes" class="custom-radio"><span>30–60
+                                            minutes</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="exercise_duration"
+                                            value=">60 minutes" class="custom-radio"><span>>60 minutes</span></label>
                                 </div>
                             </div>
                         </div>
@@ -449,40 +570,59 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">15. Tobacco Use Status:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="tobacco_status" value="Never" class="custom-radio" onchange="toggleTobaccoDetails('Never')"><span>Never used tobacco</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="tobacco_status" value="Currently" class="custom-radio" onchange="toggleTobaccoDetails('Currently')"><span>Currently using tobacco</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="tobacco_status" value="Previously" class="custom-radio" onchange="toggleTobaccoDetails('Previously')"><span>Previously used tobacco</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tobacco_status"
+                                        value="Never" class="custom-radio"
+                                        onchange="toggleTobaccoDetails('Never')"><span>Never used tobacco</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tobacco_status"
+                                        value="Currently" class="custom-radio"
+                                        onchange="toggleTobaccoDetails('Currently')"><span>Currently using
+                                        tobacco</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tobacco_status"
+                                        value="Previously" class="custom-radio"
+                                        onchange="toggleTobaccoDetails('Previously')"><span>Previously used
+                                        tobacco</span></label>
                             </div>
                         </div>
 
                         <!-- Tobacco Currently (Conditional) -->
                         <div id="tobacco-currently" class="col-span-2 conditional-content">
                             <h3 class="divider-title" style="margin-bottom: 1.5rem;">Current Tobacco Use Details</h3>
-                            
+
                             <div class="form-group" style="margin-bottom: 1.5rem;">
                                 <label class="field-label">Type:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type" value="Smoking" class="custom-radio"><span>Smoking</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type" value="Smokeless" class="custom-radio"><span>Smokeless tobacco</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type" value="Both" class="custom-radio"><span>Both</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type"
+                                            value="Smoking" class="custom-radio"><span>Smoking</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type"
+                                            value="Smokeless" class="custom-radio"><span>Smokeless
+                                            tobacco</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_type"
+                                            value="Both" class="custom-radio"><span>Both</span></label>
                                 </div>
                             </div>
 
                             <div class="form-group" style="margin-bottom: 1.5rem;">
                                 <label class="field-label">Frequency:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_freq" value="Occasionally" class="custom-radio"><span>Occasionally</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_freq" value="Daily" class="custom-radio"><span>Daily</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_freq"
+                                            value="Occasionally" class="custom-radio"><span>Occasionally</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_freq"
+                                            value="Daily" class="custom-radio"><span>Daily</span></label>
                                 </div>
                             </div>
 
                             <div class="form-group">
                                 <label class="field-label">Duration:</label>
                                 <div class="radio-grid radio-grid-4">
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration" value="<1 year" class="custom-radio"><span><1 year</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration" value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration" value="6-10 years" class="custom-radio"><span>6–10 years</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration" value=">10 years" class="custom-radio"><span>>10 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration"
+                                            value="<1 year" class="custom-radio"><span>
+                                            <1 year</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration"
+                                            value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration"
+                                            value="6-10 years" class="custom-radio"><span>6–10 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_curr_duration"
+                                            value=">10 years" class="custom-radio"><span>>10 years</span></label>
                                 </div>
                             </div>
                         </div>
@@ -490,22 +630,30 @@
                         <!-- Tobacco Previously (Conditional) -->
                         <div id="tobacco-previously" class="col-span-2 conditional-content">
                             <h3 class="divider-title" style="margin-bottom: 1.5rem;">Previous Tobacco Use Details</h3>
-                            
+
                             <div class="form-group" style="margin-bottom: 1.5rem;">
                                 <label class="field-label">Type previously used:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type" value="Smoking" class="custom-radio"><span>Smoking</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type" value="Smokeless" class="custom-radio"><span>Smokeless tobacco</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type" value="Both" class="custom-radio"><span>Both</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type"
+                                            value="Smoking" class="custom-radio"><span>Smoking</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type"
+                                            value="Smokeless" class="custom-radio"><span>Smokeless
+                                            tobacco</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_prev_type"
+                                            value="Both" class="custom-radio"><span>Both</span></label>
                                 </div>
                             </div>
 
                             <div class="form-group">
                                 <label class="field-label">Years since quitting:</label>
                                 <div class="inline-radio-group">
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years" value="<1 year" class="custom-radio"><span><1 year</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years" value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years" value=">5 years" class="custom-radio"><span>>5 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years"
+                                            value="<1 year" class="custom-radio"><span>
+                                            <1 year</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years"
+                                            value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="tobacco_quit_years"
+                                            value=">5 years" class="custom-radio"><span>>5 years</span></label>
                                 </div>
                             </div>
                         </div>
@@ -516,8 +664,12 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">16. Alcohol Consumption: Do you consume alcohol?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Yes" class="custom-radio" onchange="toggleAlcoholDetails(true)"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="No" class="custom-radio" onchange="toggleAlcoholDetails(false)"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Yes"
+                                        class="custom-radio"
+                                        onchange="toggleAlcoholDetails(true)"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="No"
+                                        class="custom-radio"
+                                        onchange="toggleAlcoholDetails(false)"><span>No</span></label>
                             </div>
                         </div>
 
@@ -526,10 +678,16 @@
                             <div class="form-group">
                                 <label class="field-label">Frequency:</label>
                                 <div class="radio-grid radio-grid-4">
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq" value="Occasionally" class="custom-radio"><span>Occasionally</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq" value="1-2 times/week" class="custom-radio"><span>1–2 times/week</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq" value="3-4 times/week" class="custom-radio"><span>3–4 times/week</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq" value="Daily" class="custom-radio"><span>Daily</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
+                                            value="Occasionally" class="custom-radio"><span>monthly once</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
+                                            value="1-2 times/week" class="custom-radio"><span>1–2
+                                            times/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
+                                            value="3-4 times/week" class="custom-radio"><span>3–4
+                                            times/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
+                                            value="Daily" class="custom-radio"><span>Daily</span></label>
                                 </div>
                             </div>
                         </div>
@@ -554,8 +712,10 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">16. Type of Diet:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="diet_type" value="Vegetarian" class="custom-radio"><span>Vegetarian</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="diet_type" value="Mixed" class="custom-radio"><span>Mixed diet</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="diet_type"
+                                        value="Vegetarian" class="custom-radio"><span>Vegetarian</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="diet_type" value="Mixed"
+                                        class="custom-radio"><span>Mixed diet</span></label>
                             </div>
                         </div>
 
@@ -563,9 +723,14 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">17. Frequency of Spicy Food Consumption:</label>
                             <div class="radio-grid">
-                                <label class="inline-radio-option"><input type="radio" name="spicy_food" value="Rarely" class="custom-radio"><span>Rarely (&lt;1 time/week)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="spicy_food" value="Sometimes" class="custom-radio"><span>Sometimes (1–3 times/week)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="spicy_food" value="Frequently" class="custom-radio"><span>Frequently (&ge;4 times/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="spicy_food" value="Rarely"
+                                        class="custom-radio"><span>Rarely (&lt;1 time/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="spicy_food"
+                                        value="Sometimes" class="custom-radio"><span>Sometimes (1–3
+                                        times/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="spicy_food"
+                                        value="Frequently" class="custom-radio"><span>Frequently (&ge;4
+                                        times/week)</span></label>
                             </div>
                         </div>
 
@@ -573,9 +738,14 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">Frequency of Fried/Fatty Food Consumption:</label>
                             <div class="radio-grid">
-                                <label class="inline-radio-option"><input type="radio" name="fried_food" value="Rarely" class="custom-radio"><span>Rarely (&lt;1 time/week)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="fried_food" value="Sometimes" class="custom-radio"><span>Sometimes (1–3 times/week)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="fried_food" value="Frequently" class="custom-radio"><span>Frequently (&ge;4 times/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="fried_food" value="Rarely"
+                                        class="custom-radio"><span>Rarely (&lt;1 time/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="fried_food"
+                                        value="Sometimes" class="custom-radio"><span>Sometimes (1–3
+                                        times/week)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="fried_food"
+                                        value="Frequently" class="custom-radio"><span>Frequently (&ge;4
+                                        times/week)</span></label>
                             </div>
                         </div>
 
@@ -583,10 +753,14 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">18. Tea/Coffee Consumption:</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="None" class="custom-radio"><span>None</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="1-2" class="custom-radio"><span>1–2 cups/day</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="3-4" class="custom-radio"><span>3–4 cups/day</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value=">4" class="custom-radio"><span>>4 cups/day</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="None"
+                                        class="custom-radio"><span>None</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="1-2"
+                                        class="custom-radio"><span>1–2 cups/day</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value="3-4"
+                                        class="custom-radio"><span>3–4 cups/day</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="tea_coffee" value=">4"
+                                        class="custom-radio"><span>>4 cups/day</span></label>
                             </div>
                         </div>
 
@@ -594,9 +768,15 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">19. Carbonated Beverage Consumption:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="carbonated" value="Never" class="custom-radio"><span>Never</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="carbonated" value="Occasionally" class="custom-radio"><span>Occasionally</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="carbonated" value="Frequently" class="custom-radio"><span>Frequently</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="carbonated" value="Never"
+                                        class="custom-radio"><span>Never</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="carbonated"
+                                        value="Occasionally" class="custom-radio"><span>One month or less</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="carbonated"
+                                        value="Frequently" class="custom-radio"><span>1-2 times per week</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="carbonated"
+                                        value="Frequently" class="custom-radio"><span>>3 times per week</span></label>
+
                             </div>
                         </div>
 
@@ -604,8 +784,10 @@
                         <div class="form-group">
                             <label class="field-label">20. Do you lie down within 2 hours after eating?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="lie_down" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="lie_down" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="lie_down" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="lie_down" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
@@ -613,8 +795,10 @@
                         <div class="form-group">
                             <label class="field-label">21. Do you frequently eat large meals?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="large_meals" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="large_meals" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="large_meals" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="large_meals" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
                     </div>
@@ -638,9 +822,12 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">22. Average sleep duration per night:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="sleep_duration" value="<5 hours" class="custom-radio"><span>&lt;5 hours</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="sleep_duration" value="5-7 hours" class="custom-radio"><span>5–7 hours</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="sleep_duration" value=">7 hours" class="custom-radio"><span>&gt;7 hours</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="sleep_duration"
+                                        value="<5 hours" class="custom-radio"><span>&lt;5 hours</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="sleep_duration"
+                                        value="5-7 hours" class="custom-radio"><span>5–7 hours</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="sleep_duration"
+                                        value=">7 hours" class="custom-radio"><span>&gt;7 hours</span></label>
                             </div>
                         </div>
 
@@ -648,8 +835,10 @@
                         <div class="form-group col-span-2">
                             <label class="field-label">23. Do you experience disturbed sleep?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="disturbed_sleep" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="disturbed_sleep" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="disturbed_sleep"
+                                        value="Yes" class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="disturbed_sleep" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
                     </div>
@@ -665,31 +854,53 @@
                     <div class="section-header">
                         <span class="section-badge">Section 7</span>
                         <h2 class="section-title">Medical History</h2>
-                        <p class="section-subtitle">Information regarding your medical background and current medications.</p>
+                        <p class="section-subtitle">Information regarding your medical background and current
+                            medications.</p>
                     </div>
 
                     <div class="form-grid">
                         <!-- 24. Diagnosed Conditions -->
                         <div class="form-group col-span-2">
-                            <label class="field-label">24. Have you ever been diagnosed by a doctor with any of the following conditions? (Select all that apply)</label>
+                            <label class="field-label">24. Have you ever been diagnosed by a doctor with any of the
+                                following conditions? (Select all that apply)</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Hypertension" class="custom-checkbox" onchange="uncheckNoneCondition()"><span>Hypertension</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Diabetes mellitus" class="custom-checkbox" onchange="uncheckNoneCondition()"><span>Diabetes mellitus</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Cardiac disease" class="custom-checkbox" onchange="uncheckNoneCondition()"><span>Cardiac disease</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Peptic ulcer disease" class="custom-checkbox" onchange="uncheckNoneCondition()"><span>Peptic ulcer disease</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Asthma" class="custom-checkbox" onchange="uncheckNoneCondition()"><span>Asthma</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="Others" class="custom-checkbox" onchange="uncheckNoneCondition(); document.getElementById('condition-other').focus()"><span>Others</span></label>
-                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="None" id="condition-none" class="custom-checkbox" onchange="clearOtherConditions()"><span>None</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Hypertension" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition()"><span>Hypertension</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Diabetes mellitus" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition()"><span>Diabetes mellitus</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Cardiac disease" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition()"><span>Cardiac disease</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Peptic ulcer disease" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition()"><span>Peptic ulcer disease</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Asthma" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition()"><span>Asthma</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions"
+                                        value="Others" class="custom-checkbox"
+                                        onchange="uncheckNoneCondition(); document.getElementById('condition-other').focus()"><span>Others</span></label>
+                                <label class="inline-radio-option"><input type="checkbox" name="conditions" value="None"
+                                        id="condition-none" class="custom-checkbox"
+                                        onchange="clearOtherConditions()"><span>None</span></label>
                             </div>
-                            <input type="text" id="condition-other" name="conditions_other" placeholder="If others, please specify..." class="input-text" style="max-width: 300px; margin-top: 1rem;">
+                            <input type="text" id="condition-other" name="conditions_other"
+                                placeholder="If others, please specify..." class="input-text"
+                                style="max-width: 300px; margin-top: 1rem;">
                         </div>
 
                         <!-- 25. Long-term medications -->
                         <div class="form-group col-span-2">
                             <label class="field-label">25. Are you currently taking any long-term medications?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="medications" value="Yes" class="custom-radio" onchange="toggleMedicationDetails(true)"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="medications" value="No" class="custom-radio" onchange="toggleMedicationDetails(false)"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="medications" value="Yes"
+                                        class="custom-radio"
+                                        onchange="toggleMedicationDetails(true)"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="medications" value="No"
+                                        class="custom-radio"
+                                        onchange="toggleMedicationDetails(false)"><span>No</span></label>
                             </div>
                         </div>
 
@@ -697,7 +908,8 @@
                         <div id="medication-details" class="col-span-2 conditional-content">
                             <div class="form-group">
                                 <label class="field-label">If yes, specify the condition:</label>
-                                <input type="text" id="medication-condition" name="medication_condition" placeholder="E.g., Blood pressure, Diabetes..." class="input-text">
+                                <input type="text" id="medication-condition" name="medication_condition"
+                                    placeholder="E.g., Blood pressure, Diabetes..." class="input-text">
                             </div>
                         </div>
                     </div>
@@ -713,17 +925,24 @@
                     <div class="section-header">
                         <span class="section-badge">Section 8</span>
                         <h2 class="section-title">Family History</h2>
-                        <p class="section-subtitle">Information about any gastrointestinal conditions in your family.</p>
+                        <p class="section-subtitle">Information about any gastrointestinal conditions in your family.
+                        </p>
                     </div>
 
                     <div class="form-grid">
-                        <!-- 25. Family History -->
+                        <!-- 26. Family History -->
                         <div class="form-group col-span-2">
-                            <label class="field-label">25. Family history of GERD or gastrointestinal disease:</label>
+                            <label class="field-label">26. Family history of GERD or gastrointestinal disease:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="family_history" value="Yes" class="custom-radio" onchange="toggleFamilyHistoryDetails(true)"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_history" value="No" class="custom-radio" onchange="toggleFamilyHistoryDetails(false)"><span>No</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_history" value="Not sure" class="custom-radio" onchange="toggleFamilyHistoryDetails(false)"><span>Not sure</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_history" value="Yes"
+                                        class="custom-radio"
+                                        onchange="toggleFamilyHistoryDetails(true)"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_history" value="No"
+                                        class="custom-radio"
+                                        onchange="toggleFamilyHistoryDetails(false)"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_history"
+                                        value="Not sure" class="custom-radio"
+                                        onchange="toggleFamilyHistoryDetails(false)"><span>Not sure</span></label>
                             </div>
                         </div>
 
@@ -731,7 +950,15 @@
                         <div id="family-history-details" class="col-span-2 conditional-content">
                             <div class="form-group">
                                 <label class="field-label">If yes, specify the disease:</label>
-                                <input type="text" id="family-disease" name="family_disease" placeholder="E.g., Acid Reflux, Stomach Ulcer..." class="input-text">
+                                <input type="text" id="family-disease" name="family_disease" list="family-disease-list"
+                                    placeholder="Select or type disease..." class="input-text">
+                                <datalist id="family-disease-list">
+                                    <option value="GERD"></option>
+                                    <option value="Peptic ulcer disease"></option>
+                                    <option value="Barrett's esophagus"></option>
+                                    <option value="Esophageal cancer"></option>
+                                    <option value="Gastric cancer"></option>
+                                </datalist>
                             </div>
                         </div>
                     </div>
@@ -751,25 +978,33 @@
                     </div>
 
                     <div class="form-grid">
-                        <!-- 26. Occupational Stress -->
+                        <!-- 27. Occupational Stress -->
                         <div class="form-group col-span-2">
-                            <label class="field-label">26. Occupational Stress:</label>
+                            <label class="field-label">27. Occupational Stress:</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="occupational_stress" value="None" class="custom-radio"><span>None</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupational_stress" value="Mild" class="custom-radio"><span>Mild</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupational_stress" value="Moderate" class="custom-radio"><span>Moderate</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="occupational_stress" value="Severe" class="custom-radio"><span>Severe</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupational_stress"
+                                        value="None" class="custom-radio"><span>None</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupational_stress"
+                                        value="Mild" class="custom-radio"><span>Mild</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupational_stress"
+                                        value="Moderate" class="custom-radio"><span>Moderate</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="occupational_stress"
+                                        value="Severe" class="custom-radio"><span>Severe</span></label>
                             </div>
                         </div>
 
-                        <!-- 27. Family Stress -->
+                        <!-- 28. Family Stress -->
                         <div class="form-group col-span-2">
-                            <label class="field-label">27. Sociocultural / Family Stress:</label>
+                            <label class="field-label">28. Sociocultural / Family Stress:</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="None" class="custom-radio"><span>None</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="Mild" class="custom-radio"><span>Mild</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="Moderate" class="custom-radio"><span>Moderate</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="Severe" class="custom-radio"><span>Severe</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="None"
+                                        class="custom-radio"><span>None</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_stress" value="Mild"
+                                        class="custom-radio"><span>Mild</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_stress"
+                                        value="Moderate" class="custom-radio"><span>Moderate</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="family_stress"
+                                        value="Severe" class="custom-radio"><span>Severe</span></label>
                             </div>
                         </div>
                     </div>
@@ -785,67 +1020,93 @@
                     <div class="section-header">
                         <span class="section-badge">Section 10</span>
                         <h2 class="section-title">GERD Symptom Assessment</h2>
-                        <p class="section-subtitle">Indicate how often you experienced the following symptoms during the <strong>past 7 days</strong>.</p>
+                        <p class="section-subtitle">Indicate how often you experienced the following symptoms during the
+                            <strong>past 7 days</strong>.
+                        </p>
                     </div>
 
                     <div class="form-grid">
                         <div class="form-group col-span-2">
                             <label class="field-label">1. Burning sensation in the chest (heart burn)</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_1" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">2. Acid or sour fluid coming back into the mouth</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_2" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">3. Pain or discomfort in the upper abdomen</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_3" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">4. Nausea</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_4" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">5. Difficulty swallowing food</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_5" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">6. Feeling of food coming back after eating</label>
                             <div class="radio-grid radio-grid-4">
-                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="0" class="custom-radio"><span>0 (None)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="1" class="custom-radio"><span>1 (1 day)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="2" class="custom-radio"><span>2 (2–3 days)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="3" class="custom-radio"><span>3 (4–7 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="0"
+                                        class="custom-radio"><span>0 (None)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="1"
+                                        class="custom-radio"><span>1 (1 day)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="2"
+                                        class="custom-radio"><span>2 (2–3 days)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="gerd_6" value="3"
+                                        class="custom-radio"><span>3 (4–7 days)</span></label>
                             </div>
                         </div>
                     </div>
@@ -868,40 +1129,50 @@
                         <div class="form-group">
                             <label class="field-label">28. Unintentional weight loss</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="redflag_1" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="redflag_1" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_1" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_1" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label class="field-label">29. Persistent vomiting</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="redflag_2" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="redflag_2" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_2" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_2" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label class="field-label">30. Difficulty swallowing</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="redflag_3" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="redflag_3" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_3" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_3" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label class="field-label">31. Vomiting blood or black stools</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="redflag_4" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="redflag_4" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_4" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_4" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group">
                             <label class="field-label">32. Severe or persistent chest pain</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="redflag_5" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="redflag_5" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_5" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="redflag_5" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
                     </div>
@@ -917,56 +1188,70 @@
                     <div class="section-header">
                         <span class="section-badge">Section 14</span>
                         <h2 class="section-title">App Usability Assessment</h2>
-                        <p class="section-subtitle">Please provide your feedback on your experience using this application.</p>
+                        <p class="section-subtitle">Please provide your feedback on your experience using this
+                            application.</p>
                     </div>
 
                     <div class="form-grid">
                         <div class="form-group col-span-2">
                             <label class="field-label">33. Was the application easy to understand?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="usability_1" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_1" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_1" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_1" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">34. Was the questionnaire easy to complete?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="usability_2" value="Yes" class="custom-radio"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_2" value="No" class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_2" value="Yes"
+                                        class="custom-radio"><span>Yes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_2" value="No"
+                                        class="custom-radio"><span>No</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">35. How easy was it to navigate the application?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="usability_3" value="Very easy" class="custom-radio"><span>Very easy</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_3" value="Easy" class="custom-radio"><span>Easy</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_3" value="Difficult" class="custom-radio"><span>Difficult</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_3"
+                                        value="Very easy" class="custom-radio"><span>Very easy</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_3" value="Easy"
+                                        class="custom-radio"><span>Easy</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_3"
+                                        value="Difficult" class="custom-radio"><span>Difficult</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">36. Time taken to complete the questionnaire:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="usability_4" value="<5 minutes" class="custom-radio"><span>&lt;5 minutes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_4" value="5-10 minutes" class="custom-radio"><span>5–10 minutes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_4" value=">10 minutes" class="custom-radio"><span>&gt;10 minutes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_4"
+                                        value="<5 minutes" class="custom-radio"><span>&lt;5 minutes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_4"
+                                        value="5-10 minutes" class="custom-radio"><span>5–10 minutes</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_4"
+                                        value=">10 minutes" class="custom-radio"><span>&gt;10 minutes</span></label>
                             </div>
                         </div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">37. Overall satisfaction with the application:</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="usability_5" value="Yes" class="custom-radio"><span>Yes (Satisfied)</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="usability_5" value="No" class="custom-radio"><span>No (Not Satisfied)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_5" value="Yes"
+                                        class="custom-radio"><span>Yes (Satisfied)</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="usability_5" value="No"
+                                        class="custom-radio"><span>No (Not Satisfied)</span></label>
                             </div>
                         </div>
                     </div>
 
                     <div class="form-footer">
                         <button type="button" onclick="prevStep(11)" class="btn btn-secondary">Back</button>
-                        <button type="button" onclick="nextStep(13)" class="btn btn-primary" style="background-color: #16a34a;">Submit & View Results</button>
+                        <button type="button" onclick="nextStep(13)" class="btn btn-primary"
+                            style="background-color: #16a34a;">Submit & View Results</button>
                     </div>
                 </div>
 
@@ -980,10 +1265,17 @@
                     <!-- Medical Alert (Consultation Recommendation) -->
                     <div id="doctor-recommendation" class="alert-danger-lg" style="margin-bottom: 1.5rem;">
                         <div class="alert-danger-lg-header">
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" width="28" height="28">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z">
+                                </path>
+                            </svg>
                             MEDICAL CONSULTATION ADVISED
                         </div>
-                        <p style="font-size: 1rem; margin-top: 0.25rem;">Based on your reported warning symptoms or high symptom score, we strongly advise you to <strong>seek a medical consultation with a healthcare professional</strong>. This application is for screening only.</p>
+                        <p style="font-size: 1rem; margin-top: 0.25rem;">Based on your reported warning symptoms or high
+                            symptom score, we strongly advise you to <strong>seek a medical consultation with a
+                                healthcare professional</strong>. This application is for screening only.</p>
                     </div>
 
                     <!-- Summary Grid (BMI & Score) -->
@@ -994,25 +1286,37 @@
                         </div>
                         <div class="summary-item">
                             <div class="summary-label">Symptom Score</div>
-                            <div class="summary-value"><span id="gerd-score">0</span><span style="font-size: 1rem; color: var(--text-muted)">/18</span></div>
+                            <div class="summary-value"><span id="gerd-score">0</span><span
+                                    style="font-size: 1rem; color: var(--text-muted)">/18</span></div>
                         </div>
                     </div>
 
                     <!-- Dynamic Risk Level Badges -->
-                    <div id="risk-severe" class="alert-danger-lg" style="display: none; align-items: center; justify-content: center; text-align: center;">
+                    <div id="risk-severe" class="alert-danger-lg"
+                        style="display: none; align-items: center; justify-content: center; text-align: center;">
                         <div class="alert-danger-lg-header">Severe GERD Risk</div>
                     </div>
-                    
-                    <div id="risk-moderate" class="alert-warning-lg" style="display: none; align-items: center; justify-content: center; text-align: center;">
+
+                    <div id="risk-moderate" class="alert-warning-lg"
+                        style="display: none; align-items: center; justify-content: center; text-align: center;">
                         <div class="alert-warning-lg-header">
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
                             Moderate GERD Risk
                         </div>
                     </div>
 
-                    <div id="risk-mild" class="alert-success-lg" style="display: none; align-items: center; justify-content: center; text-align: center;">
+                    <div id="risk-mild" class="alert-success-lg"
+                        style="display: none; align-items: center; justify-content: center; text-align: center;">
                         <div class="alert-success-lg-header">
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
                             Mild GERD Risk
                         </div>
                     </div>
@@ -1020,7 +1324,12 @@
                     <!-- Personalized Lifestyle Advice -->
                     <div id="advice-section" class="advice-box">
                         <h3>
-                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path></svg>
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" width="20" height="20">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z">
+                                </path>
+                            </svg>
                             Personalized Lifestyle Advice
                         </h3>
                         <ul id="personalized-advice-list" class="advice-list">
@@ -1030,18 +1339,21 @@
 
                     <div class="info-box">
                         <h3>Disclaimer</h3>
-                        <p>This mobile application is intended <strong>only as a screening tool</strong> and not for medical diagnosis. The results and lifestyle recommendations should not replace a thorough evaluation by a qualified medical professional.</p>
+                        <p>This mobile application is intended <strong>only as a screening tool</strong> and not for
+                            medical diagnosis. The results and lifestyle recommendations should not replace a thorough
+                            evaluation by a qualified medical professional.</p>
                     </div>
 
                     <div class="form-footer" style="justify-content: center; margin-top: 3rem;">
-                        <button type="button" onclick="window.location.reload()" class="btn btn-secondary">Restart Questionnaire</button>
+                        <button type="button" onclick="window.location.reload()" class="btn btn-secondary">Restart
+                            Questionnaire</button>
                     </div>
                 </div>
 
             </form>
         </div>
     </main>
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
+
 </html>
-    
