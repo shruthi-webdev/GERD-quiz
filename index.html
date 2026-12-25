@@ -906,10 +906,156 @@
 
                         <!-- Medication Details (Conditional) -->
                         <div id="medication-details" class="col-span-2 conditional-content">
-                            <div class="form-group">
-                                <label class="field-label">If yes, specify the condition:</label>
-                                <input type="text" id="medication-condition" name="medication_condition"
-                                    placeholder="E.g., Blood pressure, Diabetes..." class="input-text">
+                            <div class="med-table-wrapper">
+                                <table class="med-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Disease/Condition</th>
+                                            <th>Taking Medication (Yes/No)</th>
+                                            <th>Duration of Medication</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Hypertension</td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_hypertension" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_hypertension" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_hypertension" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Diabetes mellitus</td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_diabetes" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_diabetes" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_diabetes" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Cardiac disease</td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_cardiac" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_cardiac" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_cardiac" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Peptic ulcer disease</td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_peptic" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_peptic" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_peptic" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Asthma</td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_asthma" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_asthma" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_asthma" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>
+                                                <div class="med-other-row">
+                                                    <span>Other:</span>
+                                                    <input type="text" id="med-other-name" name="med_other_name"
+                                                        placeholder="Specify..." class="input-text">
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <div class="inline-radio-group">
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_other" value="Yes" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>Yes</span></label>
+                                                    <label class="inline-radio-option"><input type="checkbox"
+                                                            name="med_other" value="No" class="custom-checkbox"
+                                                            onchange="toggleMedYesNo(this)"><span>No</span></label>
+                                                </div>
+                                            </td>
+                                            <td>
+                                                <select name="dur_other" class="form-input">
+                                                    <option value="">Select duration</option>
+                                                    <option value="< 1 year">&lt; 1 year</option>
+                                                    <option value="1-5 years">1–5 years</option>
+                                                    <option value="6-10 years">6–10 years</option>
+                                                    <option value="> 10 years">&gt; 10 years</option>
+                                                </select>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
                             </div>
                         </div>
                     </div>
@@ -988,15 +1134,19 @@
                         <!-- 27. Occupational Stress -->
                         <div class="form-group col-span-2">
                             <label class="field-label">27. Occupational Stress:</label>
-                            <div class="radio-grid radio-grid-4">
+                            <div class="inline-radio-group" style="flex-direction: column; gap: 0.75rem;">
                                 <label class="inline-radio-option"><input type="radio" name="occupational_stress"
-                                        value="None" class="custom-radio"><span>None</span></label>
+                                        value="None" class="custom-radio"><span><strong>None</strong> – No work-related
+                                        stress</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="occupational_stress"
-                                        value="Mild" class="custom-radio"><span>Mild</span></label>
+                                        value="Mild" class="custom-radio"><span><strong>Mild</strong> – Occasional
+                                        stress that does not affect daily activities</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="occupational_stress"
-                                        value="Moderate" class="custom-radio"><span>Moderate</span></label>
+                                        value="Moderate" class="custom-radio"><span><strong>Moderate</strong> – Frequent
+                                        stress that sometimes affects work or daily life</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="occupational_stress"
-                                        value="Severe" class="custom-radio"><span>Severe</span></label>
+                                        value="Severe" class="custom-radio"><span><strong>Severe</strong> – Persistent
+                                        stress that significantly affects work or daily life</span></label>
                             </div>
                         </div>
 

@@ -364,6 +364,28 @@ function toggleAlcoholDetails(show) {
     }
 }
 
+// Conditional Logic for Long-Term Medications (Section 7, Q25)
+function toggleMedicationDetails(show) {
+    const details = document.getElementById('medication-details');
+    if (show) {
+        details.classList.add('show');
+    } else {
+        details.classList.remove('show');
+        details.querySelectorAll('input[type="checkbox"]').forEach(el => el.checked = false);
+        details.querySelectorAll('select').forEach(sel => sel.selectedIndex = 0);
+        const otherInput = document.getElementById('med-other-name');
+        if (otherInput) otherInput.value = '';
+    }
+}
+
+function toggleMedYesNo(checkbox) {
+    if (checkbox.checked) {
+        document.querySelectorAll(`input[name="${checkbox.name}"]`).forEach(el => {
+            if (el !== checkbox) el.checked = false;
+        });
+    }
+}
+
 // Conditional Logic for Medical Conditions Table
 function toggleMedRow(id) {
     const checkbox = document.querySelector(`input[name="cond_${id}"]`);

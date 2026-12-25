@@ -677,3 +677,45 @@
         }
         .summary-label { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em; }
         .summary-value { font-size: 1.5rem; font-weight: 700; color: var(--primary); margin-top: 0.25rem; }
+
+        /* Medication Details Table (Section 7, Q25) */
+        .med-table-wrapper {
+            overflow-x: auto;
+        }
+        .med-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.925rem;
+        }
+        .med-table th {
+            text-align: left;
+            padding: 0.75rem 0.75rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            border-bottom: 2px solid var(--border-color);
+            white-space: nowrap;
+        }
+        .med-table td {
+            padding: 0.75rem 0.75rem;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: middle;
+            color: var(--text-dark);
+        }
+        .med-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .med-table .form-input {
+            min-width: 150px;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.875rem;
+        }
+        .med-other-row {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .med-other-row .input-text {
+            max-width: 160px;
+            padding: 0.4rem 0.6rem;
+            font-size: 0.875rem;
+        }
