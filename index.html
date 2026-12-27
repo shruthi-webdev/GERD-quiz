@@ -309,7 +309,7 @@
                             <select name="head_edu" class="form-input"
                                 style="width: 100%; max-width: 400px; padding: 0.75rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: inherit; font-size: 1rem; color: var(--text-color); background-color: white;">
                                 <option value="" data-score="0" disabled selected>Select Education Level</option>
-                                <option value="Profession or honors" data-score="7">Profession or honors</option>
+                                <option value="Professional or honours Degree" data-score="7">Professional or honours Degree</option>
                                 <option value="Graduate" data-score="6">Graduate</option>
                                 <option value="Intermediate or diploma" data-score="5">Intermediate or diploma</option>
                                 <option value="High school certificate" data-score="4">High school certificate</option>
@@ -658,36 +658,90 @@
                             </div>
                         </div>
 
-                        <!-- 16. Alcohol Consumption -->
+                        <!-- 14. Alcohol Consumption -->
                         <div class="col-span-2 divider"></div>
 
                         <div class="form-group col-span-2">
                             <label class="field-label">14. Alcohol Consumption: Do you consume alcohol?</label>
                             <div class="inline-radio-group">
-                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Yes"
+                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Never"
                                         class="custom-radio"
-                                        onchange="toggleAlcoholDetails(true)"><span>Yes</span></label>
-                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="No"
+                                        onchange="toggleAlcoholDetails('Never')"><span>Never consumed alcohol</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Currently"
                                         class="custom-radio"
-                                        onchange="toggleAlcoholDetails(false)"><span>No</span></label>
+                                        onchange="toggleAlcoholDetails('Currently')"><span>Currently consuming alcohol</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="alcohol" value="Previously"
+                                        class="custom-radio"
+                                        onchange="toggleAlcoholDetails('Previously')"><span>Previously consumed alcohol (stopped)</span></label>
                             </div>
                         </div>
 
-                        <!-- Alcohol Details (Conditional) -->
-                        <div id="alcohol-details" class="col-span-2 conditional-content">
-                            <div class="form-group">
-                                <label class="field-label">Frequency:</label>
-                                <div class="radio-grid radio-grid-4">
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
-                                            value="Occasionally" class="custom-radio"><span>monthly once</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
-                                            value="1-2 times/week" class="custom-radio"><span>1–2
-                                            times/week</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
-                                            value="3-4 times/week" class="custom-radio"><span>3–4
-                                            times/week</span></label>
-                                    <label class="inline-radio-option"><input type="radio" name="alcohol_freq"
+                        <!-- Alcohol Currently (Conditional) -->
+                        <div id="alcohol-currently" class="col-span-2 conditional-content">
+                            <h3 class="divider-title" style="margin-bottom: 1.5rem;">If currently consuming alcohol:</h3>
+
+                            <div class="form-group" style="margin-bottom: 1.5rem;">
+                                <label class="field-label">Frequency of consumption:</label>
+                                <div class="inline-radio-group" style="flex-direction: column; gap: 0.75rem;">
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_freq"
+                                            value="Occasionally (less than once a month)" class="custom-radio"><span>Occasionally (less than once a month)</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_freq"
+                                            value="Once a month" class="custom-radio"><span>Once a month</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_freq"
+                                            value="1-2 times/week" class="custom-radio"><span>1–2 times/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_freq"
+                                            value="3-4 times/week" class="custom-radio"><span>3–4 times/week</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_freq"
                                             value="Daily" class="custom-radio"><span>Daily</span></label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="field-label">Duration of consumption:</label>
+                                <div class="radio-grid">
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_duration"
+                                            value="Less than 1 year" class="custom-radio"><span>Less than 1 year</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_duration"
+                                            value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_duration"
+                                            value="6-10 years" class="custom-radio"><span>6–10 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_duration"
+                                            value="11-15 years" class="custom-radio"><span>11–15 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_curr_duration"
+                                            value="More than 15 years" class="custom-radio"><span>More than 15 years</span></label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Alcohol Previously (Conditional) -->
+                        <div id="alcohol-previously" class="col-span-2 conditional-content">
+                            <h3 class="divider-title" style="margin-bottom: 1.5rem;">If previously consumed alcohol:</h3>
+
+                            <div class="form-group" style="margin-bottom: 1.5rem;">
+                                <label class="field-label">Duration of previous consumption:</label>
+                                <div class="radio-grid">
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_duration"
+                                            value="Less than 1 year" class="custom-radio"><span>Less than 1 year</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_duration"
+                                            value="1-5 years" class="custom-radio"><span>1–5 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_duration"
+                                            value="6-10 years" class="custom-radio"><span>6–10 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_duration"
+                                            value="11-15 years" class="custom-radio"><span>11–15 years</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_duration"
+                                            value="More than 15 years" class="custom-radio"><span>More than 15 years</span></label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="field-label">Time since stopping alcohol consumption:</label>
+                                <div class="inline-radio-group">
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_quit"
+                                            value="Less than 6 months" class="custom-radio"><span>Less than 6 months</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_quit"
+                                            value="6 months-1 year" class="custom-radio"><span>6 months–1 year</span></label>
+                                    <label class="inline-radio-option"><input type="radio" name="alcohol_prev_quit"
+                                            value="More than 1 year" class="custom-radio"><span>More than 1 year</span></label>
                                 </div>
                             </div>
                         </div>
@@ -788,6 +842,8 @@
                                         class="custom-radio"><span>Yes</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="lie_down" value="No"
                                         class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="lie_down" value="Sometimes"
+                                        class="custom-radio"><span>Sometimes</span></label>
                             </div>
                         </div>
 
@@ -799,6 +855,8 @@
                                         class="custom-radio"><span>Yes</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="large_meals" value="No"
                                         class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="large_meals" value="Sometimes"
+                                        class="custom-radio"><span>Sometimes</span></label>
                             </div>
                         </div>
                     </div>
@@ -839,6 +897,8 @@
                                         value="Yes" class="custom-radio"><span>Yes</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="disturbed_sleep" value="No"
                                         class="custom-radio"><span>No</span></label>
+                                <label class="inline-radio-option"><input type="radio" name="disturbed_sleep" value="Sometimes"
+                                        class="custom-radio"><span>Sometimes</span></label>
                             </div>
                         </div>
                     </div>
@@ -1404,9 +1464,21 @@
                             <label class="field-label">44. Overall satisfaction with the application:</label>
                             <div class="inline-radio-group">
                                 <label class="inline-radio-option"><input type="radio" name="usability_5" value="Yes"
-                                        class="custom-radio"><span>Yes (Satisfied)</span></label>
+                                        class="custom-radio"
+                                        onchange="toggleUsabilityImprovement(false)"><span>Yes (Satisfied)</span></label>
                                 <label class="inline-radio-option"><input type="radio" name="usability_5" value="No"
-                                        class="custom-radio"><span>No (Not Satisfied)</span></label>
+                                        class="custom-radio"
+                                        onchange="toggleUsabilityImprovement(true)"><span>No (Not Satisfied)</span></label>
+                            </div>
+                        </div>
+
+                        <!-- Usability Improvement (Conditional) -->
+                        <div id="usability-improvement-details" class="col-span-2 conditional-content">
+                            <div class="form-group">
+                                <label class="field-label" for="usability-improvement">How can we improve?</label>
+                                <textarea id="usability-improvement" name="usability_improvement" rows="3"
+                                    placeholder="Please share your suggestions..." class="input-text"
+                                    style="resize: vertical;"></textarea>
                             </div>
                         </div>
                     </div>

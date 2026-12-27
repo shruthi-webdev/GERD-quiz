@@ -361,6 +361,9 @@
             color: currentColor;
             width: 1.25em;
             height: 1.25em;
+            min-width: 1.25em;
+            min-height: 1.25em;
+            flex-shrink: 0;
             border: 2px solid var(--text-light);
             border-radius: 50%;
             display: grid;
@@ -396,6 +399,9 @@
             color: currentColor;
             width: 1.25em;
             height: 1.25em;
+            min-width: 1.25em;
+            min-height: 1.25em;
+            flex-shrink: 0;
             border: 2px solid var(--text-light);
             border-radius: 0.25rem;
             display: grid;

@@ -168,7 +168,7 @@ function calculateResults() {
     }
 
     const alcohol = document.querySelector('input[name="alcohol"]:checked');
-    if (alcohol && alcohol.value === 'Yes') {
+    if (alcohol && alcohol.value === 'Currently') {
         adviceList.push("Alcohol Intake: Consider limiting or avoiding alcohol consumption, which can stimulate stomach acid production and relax esophageal muscles.");
     }
 
@@ -354,13 +354,24 @@ function toggleTobaccoDetails(status) {
 }
 
 // Conditional Logic for Alcohol
-function toggleAlcoholDetails(show) {
-    const details = document.getElementById('alcohol-details');
-    if (show) {
-        details.classList.add('show');
-    } else {
-        details.classList.remove('show');
-        document.querySelectorAll('input[name="alcohol_freq"]').forEach(el => el.checked = false);
+function toggleAlcoholDetails(status) {
+    const currentDetails = document.getElementById('alcohol-currently');
+    const prevDetails = document.getElementById('alcohol-previously');
+
+    currentDetails.classList.remove('show');
+    prevDetails.classList.remove('show');
+
+    if (status !== 'Currently') {
+        document.querySelectorAll('input[name^="alcohol_curr_"]').forEach(el => el.checked = false);
+    }
+    if (status !== 'Previously') {
+        document.querySelectorAll('input[name^="alcohol_prev_"]').forEach(el => el.checked = false);
+    }
+
+    if (status === 'Currently') {
+        currentDetails.classList.add('show');
+    } else if (status === 'Previously') {
+        prevDetails.classList.add('show');
     }
 }
 
@@ -420,5 +431,17 @@ function toggleFamilyHistoryDetails(show) {
     } else {
         details.classList.remove('show');
         document.querySelectorAll('input[name="family_disease"]').forEach(el => el.checked = false);
+    }
+}
+
+// Conditional Logic for Usability Improvement (Section 12, Q44)
+function toggleUsabilityImprovement(show) {
+    const details = document.getElementById('usability-improvement-details');
+    if (show) {
+        details.classList.add('show');
+    } else {
+        details.classList.remove('show');
+        const textarea = document.getElementById('usability-improvement');
+        if (textarea) textarea.value = '';
     }
 }
