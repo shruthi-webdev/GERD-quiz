@@ -725,3 +725,75 @@
             padding: 0.4rem 0.6rem;
             font-size: 0.875rem;
         }
+
+        /* Language Selection & Google Translate Cleanup */
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+        .lang-select {
+            padding: 0.4rem 0.75rem;
+            border: 1px solid var(--border-color);
+            border-radius: 9999px;
+            background-color: white;
+            color: var(--text-main);
+            font-family: inherit;
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .lang-select:focus {
+            outline: 2px solid var(--primary-border);
+            outline-offset: 2px;
+        }
+        .language-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        @media (min-width: 640px) {
+            .language-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        .language-card {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.1rem 1.25rem;
+            border: 1px solid var(--border-color);
+            border-radius: 0.75rem;
+            background-color: white;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .language-card:hover {
+            background-color: var(--bg-body);
+            border-color: var(--primary-border);
+        }
+        .language-card:has(input:checked) {
+            border-color: var(--primary);
+            background-color: var(--primary-light);
+        }
+        .language-card-text {
+            display: flex;
+            flex-direction: column;
+        }
+        .language-native {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .language-sub {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+        body {
+            top: 0 !important;
+        }
+        body > .skiptranslate,
+        iframe.goog-te-banner-frame {
+            display: none !important;
+        }

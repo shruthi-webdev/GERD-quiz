@@ -26,9 +26,18 @@
                     <p class="header-subtitle">Participant Dashboard</p>
                 </div>
             </div>
-            <div class="secure-badge">
-                <span class="dot-pulse"></span>
-                Secure & Confidential
+            <div class="header-actions">
+                <select id="header-lang-select" class="lang-select notranslate" aria-label="Choose Language"
+                    onchange="selectLanguage(this.value)">
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी (Hindi)</option>
+                    <option value="ta">தமிழ் (Tamil)</option>
+                    <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                </select>
+                <div class="secure-badge">
+                    <span class="dot-pulse"></span>
+                    Secure & Confidential
+                </div>
             </div>
         </div>
     </header>
@@ -174,8 +183,61 @@
         <div class="content-area">
             <form id="gerd-form" class="card" onsubmit="return false;">
 
+                <!-- SECTION 0: LANGUAGE SELECTION -->
+                <div id="section-0" class="form-section active notranslate">
+                    <div class="section-header">
+                        <span class="section-badge">Welcome</span>
+                        <h2 class="section-title">Choose Language</h2>
+                        <p class="section-subtitle">Please select your preferred language to take the GERD
+                            Self-Detection Study questionnaire.</p>
+                    </div>
+
+                    <div class="language-grid">
+                        <label class="language-card">
+                            <input type="radio" name="app_language" value="en" class="custom-radio" checked
+                                onchange="selectLanguage('en')">
+                            <div class="language-card-text">
+                                <span class="language-native">English</span>
+                                <span class="language-sub">Default language</span>
+                            </div>
+                        </label>
+
+                        <label class="language-card">
+                            <input type="radio" name="app_language" value="hi" class="custom-radio"
+                                onchange="selectLanguage('hi')">
+                            <div class="language-card-text">
+                                <span class="language-native">हिन्दी</span>
+                                <span class="language-sub">Hindi</span>
+                            </div>
+                        </label>
+
+                        <label class="language-card">
+                            <input type="radio" name="app_language" value="ta" class="custom-radio"
+                                onchange="selectLanguage('ta')">
+                            <div class="language-card-text">
+                                <span class="language-native">தமிழ்</span>
+                                <span class="language-sub">Tamil</span>
+                            </div>
+                        </label>
+
+                        <label class="language-card">
+                            <input type="radio" name="app_language" value="kn" class="custom-radio"
+                                onchange="selectLanguage('kn')">
+                            <div class="language-card-text">
+                                <span class="language-native">ಕನ್ನಡ</span>
+                                <span class="language-sub">Kannada</span>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="form-footer" style="justify-content: flex-end;">
+                        <button type="button" onclick="startQuizWithLanguage()" class="btn btn-primary">Start
+                            Questionnaire</button>
+                    </div>
+                </div>
+
                 <!-- SECTION 1: CONSENT -->
-                <div id="section-1" class="form-section active">
+                <div id="section-1" class="form-section">
                     <div class="section-header">
                         <span class="section-badge">Section 1</span>
                         <h2 class="section-title">Participation Information and Consent</h2>
@@ -1589,6 +1651,17 @@
             </form>
         </div>
     </main>
+    <div id="google_translate_element" style="display: none;"></div>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,hi,ta,kn',
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
     <script src="script.js"></script>
 </body>
 

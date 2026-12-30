@@ -1,5 +1,55 @@
 const surveyData = {};
 
+function selectLanguage(lang) {
+    surveyData.language = lang;
+
+    const headerSelect = document.getElementById('header-lang-select');
+    if (headerSelect && headerSelect.value !== lang) {
+        headerSelect.value = lang;
+    }
+
+    const radio = document.querySelector(`input[name="app_language"][value="${lang}"]`);
+    if (radio) {
+        radio.checked = true;
+    }
+
+    if (lang === 'en') {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;';
+    } else {
+        document.cookie = `googtrans=/en/${lang}; path=/;`;
+    }
+
+    applyGoogleTranslate(lang, 0);
+}
+
+function applyGoogleTranslate(lang, attempt) {
+    const combo = document.querySelector('.goog-te-combo');
+    if (combo) {
+        if (lang === 'en') {
+            const bannerFrame = document.querySelector('iframe.goog-te-banner-frame');
+            const restoreBtn = bannerFrame?.contentDocument?.querySelector('button[id=":1.restore"]');
+            if (restoreBtn) {
+                restoreBtn.click();
+                return;
+            }
+        }
+        combo.value = lang;
+        combo.dispatchEvent(new Event('change'));
+        return;
+    }
+
+    if (attempt < 20) {
+        setTimeout(() => applyGoogleTranslate(lang, attempt + 1), 150);
+    }
+}
+
+function startQuizWithLanguage() {
+    const selected = document.querySelector('input[name="app_language"]:checked');
+    const lang = selected ? selected.value : 'en';
+    selectLanguage(lang);
+    nextStep(1);
+}
+
 function nextStep(step) {
     // Validation for Section 1
     if (step === 2) {
